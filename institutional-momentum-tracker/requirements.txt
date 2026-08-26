@@ -1,0 +1,7 @@
+# Core HTTP + parsing. Deliberately minimal: the SEC EDGAR APIs need no SDK.
+requests>=2.31,<3
+python-dotenv>=1.0,<2
+
+# Dev / test
+pytest>=8.0
+responses>=0.25          # offline mocking of requests, used by tests/

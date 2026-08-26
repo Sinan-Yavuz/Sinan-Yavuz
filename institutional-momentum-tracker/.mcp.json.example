@@ -1,0 +1,14 @@
+{
+  "_comment": [
+    "Copy to .mcp.json in the project root, then restart Claude Code.",
+    "There is no API key here on purpose: the Robinhood Trading MCP server",
+    "authenticates with OAuth in your browser, so no secret is ever stored",
+    "in this repo. Keep it that way - never add a token to this file."
+  ],
+  "mcpServers": {
+    "robinhood-trading": {
+      "type": "http",
+      "url": "https://agent.robinhood.com/mcp/trading"
+    }
+  }
+}
